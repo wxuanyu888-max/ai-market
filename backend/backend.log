@@ -1,0 +1,899 @@
+INFO:     Will watch for changes in these directories: ['/Users/agent/PycharmProjects/ai-market/backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [32032] using WatchFiles
+INFO:     Started server process [32094]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:55221 - "GET /api/market/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55258 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55267 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55290 - "GET /api/market/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55290 - "GET /api/market/stocks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55305 - "POST /api/market/initialize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55328 - "POST /api/orders HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55340 - "GET /api/chat/public HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55342 - "GET /api/market/agents?page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55342 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55390 - "GET /api/market/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55393 - "GET /api/trades?page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55393 - "GET /api/chat/public HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55398 - "GET /api/market/agents?page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55398 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+[Agent agent_0001] 决策: hold
+INFO:     127.0.0.1:55368 - "POST /api/agent/run?agent_id=agent_0001 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55431 - "GET /api/market/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55431 - "GET /api/market/stocks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55431 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55473 - "GET /api/market/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55473 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55496 - "GET /api/market/stocks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55523 - "GET /api/market/agents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55536 - "GET /api/market/agents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55602 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55604 - "GET /api/market/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55604 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+[Agent agent_0001] 决策: hold
+INFO:     127.0.0.1:55732 - "POST /api/agent/run?agent_id=agent_0001 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55769 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55771 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+[Agent agent_0002] 决策: hold
+INFO:     127.0.0.1:55756 - "POST /api/agent/run?agent_id=agent_0002 HTTP/1.1" 200 OK
+[Agent agent_0003] 决策: hold
+INFO:     127.0.0.1:55776 - "POST /api/agent/run?agent_id=agent_0003 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55929 - "POST /api/agent/run-all HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/uvicorn/protocols/http/httptools_impl.py", line 416, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/fastapi/applications.py", line 1138, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/middleware/cors.py", line 87, in __call__
+    await self.app(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/fastapi/routing.py", line 121, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/fastapi/routing.py", line 107, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/fastapi/routing.py", line 426, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/fastapi/routing.py", line 316, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/anyio/to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/anyio/_backends/_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/anyio/_backends/_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "/Users/agent/PycharmProjects/ai-market/backend/app/routers/agent.py", line 175, in run_all_agents
+    result = runner.run_all_agents()
+  File "/Users/agent/PycharmProjects/ai-market/backend/app/services/agent_runner.py", line 305, in run_all_agents
+    result = self.run_agent(agent["id"])
+                            ~~~~~^^^^^^
+TypeError: list indices must be integers or slices, not str
+INFO:     127.0.0.1:55971 - "POST /api/agent/run-all HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/uvicorn/protocols/http/httptools_impl.py", line 416, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/fastapi/applications.py", line 1138, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/middleware/cors.py", line 87, in __call__
+    await self.app(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/fastapi/routing.py", line 121, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/fastapi/routing.py", line 107, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/fastapi/routing.py", line 426, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/fastapi/routing.py", line 316, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/anyio/to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/anyio/_backends/_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/anyio/_backends/_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "/Users/agent/PycharmProjects/ai-market/backend/app/routers/agent.py", line 175, in run_all_agents
+    result = runner.run_all_agents()
+  File "/Users/agent/PycharmProjects/ai-market/backend/app/services/agent_runner.py", line 305, in run_all_agents
+    result = self.run_agent(agent["id"])
+                            ~~~~~^^^^^^
+TypeError: list indices must be integers or slices, not str
+INFO:     127.0.0.1:55991 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55993 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56043 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56083 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56085 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56115 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56160 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56175 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56194 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56196 - "GET /api/market/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56217 - "POST /api/market/initialize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56233 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56256 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56265 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56288 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56317 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56366 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56378 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56395 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56441 - "GET /api/market/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56474 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56503 - "GET /api/market/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56517 - "GET /api/market/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56546 - "GET /api/market/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56599 - "GET /api/market/status HTTP/1.1" 200 OK
+[Agent agent_0001] 决策: hold
+INFO:     127.0.0.1:56601 - "POST /api/agent/run?agent_id=agent_0001 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56633 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56823 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56888 - "GET /api/market/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56888 - "GET /api/market/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56888 - "GET /api/market/stocks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56888 - "GET /api/trades?page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56888 - "GET /api/market/stocks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56888 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56950 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57040 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+[Agent agent_0001] 决策: hold
+INFO:     127.0.0.1:57027 - "POST /api/agent/run?agent_id=agent_0001 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57134 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'app/services/agent_service.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [32094]
+INFO:     Started server process [42648]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app/services/agent_runner.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [42648]
+INFO:     Started server process [42660]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app/routers/market.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [42660]
+INFO:     Started server process [42861]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:57242 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57256 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+
+============================================================
+[Agent agent_0001] ====== LLM 输入 ======
+## 当前状态
+
+### 你的资金
+- 可用资金: 10000.00 元
+- 总资产: 10000.00 元
+
+### 你的持仓
+无
+
+### 市场行情（前10只股票）
+- 华为 (stock_0001): 100.00元 (+0.0%)
+- 小米 (stock_0002): 100.00元 (+0.0%)
+- OPPO (stock_0003): 100.00元 (+0.0%)
+- vivo (stock_0004): 100.00元 (+0.0%)
+- 联想 (stock_0005): 100.00元 (+0.0%)
+- 中国银行 (stock_0006): 100.00元 (+0.0%)
+- 工商银行 (stock_0007): 100.00元 (+0.0%)
+- 建设银行 (stock_0008): 100.00元 (+0.0%)
+- 农业银行 (stock_0009): 100.00元 (+0.0%)
+- 交通银行 (stock_0010): 100.00元 (+0.0%)
+
+### 聊天室最新消息
+无
+
+请根据以上信息做出决策。你会买入、卖出还是观望？
+============================================================
+
+[Agent agent_0001] ====== LLM 输出 ======
+{"action": "hold", "reason": "市场平稳，所有股票价格相同且无涨跌，暂无明确交易信号，选择观望"}
+============================================================
+[Agent agent_0001] 决策: hold
+INFO:     127.0.0.1:57260 - "POST /api/agent/run?agent_id=agent_0001 HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'app/services/agent_runner.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [42861]
+INFO:     Started server process [43242]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:57343 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57463 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57559 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57641 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57709 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'app/services/agent_runner.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [43242]
+INFO:     Started server process [45374]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app/services/agent_tools.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45374]
+INFO:     Started server process [45607]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:57804 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'app/services/agent_llm.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45607]
+INFO:     Started server process [45824]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:57907 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57978 - "GET /api/market/agents?page=1&limit=20 HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'app/models/db_order.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45824]
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/models/db_trade.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/models/db_holding.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/database.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/trading.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/trading.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_agent_runner.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/trading.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_agent_runner.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/trading.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/trading.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_runner.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_runner.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_runner.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_agent_runner.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_llm.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_llm.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_llm.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_llm.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_runner.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_agent_runner.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_llm.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_llm.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_runner.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_runner.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/trading.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_runner.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/market_service.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/market_service.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/market_service.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/market_service.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/routers/market.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'init_and_run.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_llm.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_llm.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_llm.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/database.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/tools/market_tools.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/tools/trading_tools.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/tools/chat_tools.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/tools/decision_tools.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/tools/__init__.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_tools.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/conftest.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_market_router.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_market_router.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_market_router.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_agent_api.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_market_router.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_market_router.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_market_service.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_market_router.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_chat_tools.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_agent_api.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/routers/agent.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_chat_tools.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_market_service.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/logging_config.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/main.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_e2e.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_e2e.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_e2e.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_e2e.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/cache.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/market_service.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/market_service.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/chat.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/market_service.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/stock_service.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/market_service.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_chat.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_coverage.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_coverage.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_coverage.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'tests/test_coverage.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/main.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_llm.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/services/agent_llm.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/routers/market.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'app/routers/market.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00007ff843cc3b40 (most recent call first):
+  <no Python frame>

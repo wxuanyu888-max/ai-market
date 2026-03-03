@@ -1,0 +1,1732 @@
+2026-03-03 21:29:44 - ai_market - INFO - main.py:57 - AI Market API 启动中...
+2026-03-03 21:29:44 - ai_market - INFO - main.py:59 - 数据库初始化完成
+2026-03-03 21:30:13 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:30:13 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.044s
+2026-03-03 21:30:20 - ai_market - INFO - main.py:24 - Request: GET /health
+2026-03-03 21:30:20 - ai_market - INFO - main.py:30 - Response: GET /health status=200 time=0.001s
+2026-03-03 21:30:29 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:30:29 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 21:30:36 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 21:30:36 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 21:30:57 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 21:30:57 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.006s
+2026-03-03 21:30:58 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:30:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 21:31:36 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 21:31:36 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 21:31:56 - ai_market - INFO - main.py:57 - AI Market API 启动中...
+2026-03-03 21:31:56 - ai_market - INFO - main.py:59 - 数据库初始化完成
+2026-03-03 21:31:57 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:31:57 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.005s
+2026-03-03 21:31:58 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:31:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.005s
+2026-03-03 21:32:57 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:32:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.005s
+2026-03-03 21:32:58 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:32:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 21:33:29 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 21:33:29 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.008s
+2026-03-03 21:33:30 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:33:30 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.005s
+2026-03-03 21:33:57 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:33:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.005s
+2026-03-03 21:34:26 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 21:34:27 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.035s
+2026-03-03 21:34:27 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 21:34:27 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.015s
+2026-03-03 21:34:27 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:34:27 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.011s
+2026-03-03 21:34:27 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:34:27 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.018s
+2026-03-03 21:34:27 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:34:27 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.017s
+2026-03-03 21:34:27 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:34:27 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.010s
+2026-03-03 21:34:27 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:34:27 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.018s
+2026-03-03 21:34:27 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:34:27 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.008s
+2026-03-03 21:34:27 - ai_market - INFO - main.py:24 - Request: POST /api/agent/run
+2026-03-03 21:34:27 - ai_market - INFO - main.py:30 - Response: POST /api/agent/run status=200 time=0.003s
+2026-03-03 21:34:30 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:34:30 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 21:34:58 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:34:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.005s
+2026-03-03 21:34:58 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:34:58 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.017s
+2026-03-03 21:34:58 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:34:58 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.005s
+2026-03-03 21:34:58 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:34:58 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.014s
+2026-03-03 21:34:58 - ai_market - INFO - main.py:24 - Request: DELETE /api/orders/order_13a5dc71
+2026-03-03 21:34:58 - ai_market - INFO - main.py:30 - Response: DELETE /api/orders/order_13a5dc71 status=200 time=0.009s
+2026-03-03 21:34:58 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:34:58 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.013s
+2026-03-03 21:34:58 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 21:34:58 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.005s
+2026-03-03 21:34:58 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 21:34:58 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.006s
+2026-03-03 21:34:58 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 21:34:58 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.014s
+2026-03-03 21:34:59 - ai_market - INFO - main.py:24 - Request: POST /api/market/initialize
+2026-03-03 21:34:59 - ai_market - INFO - main.py:30 - Response: POST /api/market/initialize status=200 time=0.063s
+2026-03-03 21:34:59 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 21:34:59 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.008s
+2026-03-03 21:34:59 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:34:59 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.012s
+2026-03-03 21:34:59 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:34:59 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.012s
+2026-03-03 21:34:59 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/agent_001
+2026-03-03 21:34:59 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/agent_001 status=200 time=0.011s
+2026-03-03 21:34:59 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/nonexistent
+2026-03-03 21:34:59 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/nonexistent status=200 time=0.010s
+2026-03-03 21:34:59 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 21:34:59 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 21:34:59 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/stock_001
+2026-03-03 21:34:59 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/stock_001 status=200 time=0.005s
+2026-03-03 21:34:59 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/nonexistent
+2026-03-03 21:34:59 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/nonexistent status=200 time=0.004s
+2026-03-03 21:35:30 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:35:30 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 21:35:34 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 21:35:34 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.003s
+2026-03-03 21:35:34 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:35:34 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 21:35:34 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 21:35:34 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.002s
+2026-03-03 21:35:35 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 21:35:35 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.002s
+2026-03-03 21:35:35 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 21:35:35 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.002s
+2026-03-03 21:35:35 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 21:35:35 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.008s
+2026-03-03 21:35:45 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 21:35:45 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.002s
+2026-03-03 21:35:45 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 21:35:45 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.003s
+2026-03-03 21:35:45 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 21:35:45 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.002s
+2026-03-03 21:35:45 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 21:35:45 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.002s
+2026-03-03 21:35:46 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 21:35:46 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.002s
+2026-03-03 21:35:48 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:35:48 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 21:35:49 - ai_market - INFO - main.py:24 - Request: GET /api/chat/public
+2026-03-03 21:35:49 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:35:49 - ai_market - INFO - main.py:30 - Response: GET /api/chat/public status=200 time=0.020s
+2026-03-03 21:35:49 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.019s
+2026-03-03 21:35:49 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 21:35:49 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 21:35:50 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 21:35:50 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.002s
+2026-03-03 21:35:58 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:35:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 21:36:58 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:36:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 21:37:58 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:37:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 21:39:10 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:39:10 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 21:40:11 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:40:11 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 21:41:12 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:41:12 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 21:42:13 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:42:13 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 21:43:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:43:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 21:44:14 - ai_market - WARNING - cache.py:31 - Redis 连接失败: Error 61 connecting to localhost:6379. Connection refused.，缓存功能禁用
+2026-03-03 21:44:15 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:44:15 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 21:45:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:45:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 21:45:28 - ai_market - WARNING - cache.py:31 - Redis 连接失败: Error 61 connecting to localhost:6379. Connection refused.，缓存功能禁用
+2026-03-03 21:45:28 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 21:45:29 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.029s
+2026-03-03 21:45:29 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 21:45:29 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.011s
+2026-03-03 21:45:29 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:45:29 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.007s
+2026-03-03 21:45:29 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:45:29 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.017s
+2026-03-03 21:45:29 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:45:29 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.014s
+2026-03-03 21:45:29 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:45:29 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.008s
+2026-03-03 21:45:29 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:45:29 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.012s
+2026-03-03 21:45:29 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:45:29 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.009s
+2026-03-03 21:45:29 - ai_market - INFO - main.py:24 - Request: POST /api/agent/run
+2026-03-03 21:45:29 - ai_market - INFO - main.py:30 - Response: POST /api/agent/run status=200 time=0.003s
+2026-03-03 21:45:57 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:45:57 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.018s
+2026-03-03 21:45:57 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:45:57 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.005s
+2026-03-03 21:45:57 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:45:57 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.012s
+2026-03-03 21:45:57 - ai_market - INFO - main.py:24 - Request: DELETE /api/orders/order_d90c4b10
+2026-03-03 21:45:57 - ai_market - INFO - main.py:30 - Response: DELETE /api/orders/order_d90c4b10 status=200 time=0.008s
+2026-03-03 21:45:57 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:45:57 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.013s
+2026-03-03 21:45:57 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 21:45:57 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.004s
+2026-03-03 21:45:57 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 21:45:57 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.005s
+2026-03-03 21:45:57 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 21:45:57 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.011s
+2026-03-03 21:45:58 - ai_market - INFO - main.py:24 - Request: POST /api/market/initialize
+2026-03-03 21:45:58 - ai_market - INFO - main.py:30 - Response: POST /api/market/initialize status=200 time=0.070s
+2026-03-03 21:45:58 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 21:45:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.008s
+2026-03-03 21:45:58 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:45:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.011s
+2026-03-03 21:45:58 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:45:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.012s
+2026-03-03 21:45:58 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/agent_001
+2026-03-03 21:45:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/agent_001 status=200 time=0.010s
+2026-03-03 21:45:58 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/nonexistent
+2026-03-03 21:45:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/nonexistent status=200 time=0.007s
+2026-03-03 21:45:58 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 21:45:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.003s
+2026-03-03 21:45:58 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/stock_001
+2026-03-03 21:45:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/stock_001 status=200 time=0.004s
+2026-03-03 21:45:58 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/nonexistent
+2026-03-03 21:45:58 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/nonexistent status=200 time=0.004s
+2026-03-03 21:46:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:46:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 21:47:10 - ai_market - WARNING - cache.py:31 - Redis 连接失败: Error 61 connecting to localhost:6379. Connection refused.，缓存功能禁用
+2026-03-03 21:47:10 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 21:47:10 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.029s
+2026-03-03 21:47:10 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 21:47:10 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.012s
+2026-03-03 21:47:10 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:47:10 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.007s
+2026-03-03 21:47:10 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:47:10 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.019s
+2026-03-03 21:47:10 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:47:10 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.018s
+2026-03-03 21:47:10 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:47:10 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.012s
+2026-03-03 21:47:10 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:47:11 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.013s
+2026-03-03 21:47:11 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:47:11 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.008s
+2026-03-03 21:47:11 - ai_market - INFO - main.py:24 - Request: POST /api/agent/run
+2026-03-03 21:47:11 - ai_market - INFO - main.py:30 - Response: POST /api/agent/run status=200 time=0.003s
+2026-03-03 21:47:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:47:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 21:48:13 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:48:13 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.016s
+2026-03-03 21:48:13 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:48:13 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.011s
+2026-03-03 21:48:13 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:48:13 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.070s
+2026-03-03 21:48:13 - ai_market - INFO - main.py:24 - Request: DELETE /api/orders/order_4e3d1eaf
+2026-03-03 21:48:13 - ai_market - INFO - main.py:30 - Response: DELETE /api/orders/order_4e3d1eaf status=200 time=0.011s
+2026-03-03 21:48:13 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:48:13 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.015s
+2026-03-03 21:48:13 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 21:48:13 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.005s
+2026-03-03 21:48:13 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 21:48:13 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.007s
+2026-03-03 21:48:13 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 21:48:13 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.012s
+2026-03-03 21:48:14 - ai_market - INFO - main.py:24 - Request: POST /api/market/initialize
+2026-03-03 21:48:14 - ai_market - INFO - main.py:30 - Response: POST /api/market/initialize status=200 time=0.069s
+2026-03-03 21:48:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 21:48:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.008s
+2026-03-03 21:48:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:48:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.013s
+2026-03-03 21:48:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:48:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.013s
+2026-03-03 21:48:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/agent_001
+2026-03-03 21:48:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/agent_001 status=200 time=0.010s
+2026-03-03 21:48:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/nonexistent
+2026-03-03 21:48:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/nonexistent status=200 time=0.008s
+2026-03-03 21:48:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 21:48:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.004s
+2026-03-03 21:48:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/stock_001
+2026-03-03 21:48:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/stock_001 status=200 time=0.005s
+2026-03-03 21:48:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/nonexistent
+2026-03-03 21:48:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/nonexistent status=200 time=0.009s
+2026-03-03 21:48:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:48:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 21:49:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:49:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 21:50:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:50:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 21:51:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:51:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 21:52:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:52:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.010s
+2026-03-03 21:53:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:53:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 21:54:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:54:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 21:55:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:55:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 21:55:20 - ai_market - WARNING - cache.py:31 - Redis 连接失败: Error 61 connecting to localhost:6379. Connection refused.，缓存功能禁用
+2026-03-03 21:55:20 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 21:55:20 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.034s
+2026-03-03 21:55:20 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 21:55:20 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.013s
+2026-03-03 21:55:20 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:55:20 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.007s
+2026-03-03 21:55:20 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:55:20 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.020s
+2026-03-03 21:55:20 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:55:20 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.020s
+2026-03-03 21:55:20 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:55:20 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.012s
+2026-03-03 21:55:20 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:55:20 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.016s
+2026-03-03 21:55:20 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:55:20 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.010s
+2026-03-03 21:55:20 - ai_market - INFO - main.py:24 - Request: POST /api/agent/run
+2026-03-03 21:55:20 - ai_market - INFO - main.py:30 - Response: POST /api/agent/run status=200 time=0.003s
+2026-03-03 21:55:54 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:55:54 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.015s
+2026-03-03 21:55:54 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:55:54 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.005s
+2026-03-03 21:55:54 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:55:54 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.014s
+2026-03-03 21:55:54 - ai_market - INFO - main.py:24 - Request: DELETE /api/orders/order_d792b817
+2026-03-03 21:55:54 - ai_market - INFO - main.py:30 - Response: DELETE /api/orders/order_d792b817 status=200 time=0.013s
+2026-03-03 21:55:54 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:55:54 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.069s
+2026-03-03 21:55:54 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 21:55:54 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.006s
+2026-03-03 21:55:54 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 21:55:54 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.005s
+2026-03-03 21:55:54 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 21:55:54 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.012s
+2026-03-03 21:55:55 - ai_market - INFO - main.py:24 - Request: POST /api/market/initialize
+2026-03-03 21:55:55 - ai_market - INFO - main.py:30 - Response: POST /api/market/initialize status=200 time=0.071s
+2026-03-03 21:55:55 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 21:55:55 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.009s
+2026-03-03 21:55:55 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:55:55 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.012s
+2026-03-03 21:55:55 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:55:55 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.014s
+2026-03-03 21:55:55 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/agent_001
+2026-03-03 21:55:55 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/agent_001 status=200 time=0.012s
+2026-03-03 21:55:55 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/nonexistent
+2026-03-03 21:55:55 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/nonexistent status=200 time=0.010s
+2026-03-03 21:55:55 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 21:55:55 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.004s
+2026-03-03 21:55:55 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/stock_001
+2026-03-03 21:55:55 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/stock_001 status=200 time=0.006s
+2026-03-03 21:55:55 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/nonexistent
+2026-03-03 21:55:55 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/nonexistent status=200 time=0.004s
+2026-03-03 21:56:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:56:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.006s
+2026-03-03 21:56:57 - ai_market - WARNING - cache.py:31 - Redis 连接失败: Error 61 connecting to localhost:6379. Connection refused.，缓存功能禁用
+2026-03-03 21:56:57 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 21:56:57 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.031s
+2026-03-03 21:56:57 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 21:56:57 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.012s
+2026-03-03 21:56:57 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:56:57 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.008s
+2026-03-03 21:56:57 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:56:57 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.021s
+2026-03-03 21:56:57 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:56:57 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.018s
+2026-03-03 21:56:57 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:56:57 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.011s
+2026-03-03 21:56:57 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:56:57 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.017s
+2026-03-03 21:56:57 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:56:57 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.009s
+2026-03-03 21:56:57 - ai_market - INFO - main.py:24 - Request: POST /api/agent/run
+2026-03-03 21:56:57 - ai_market - INFO - main.py:30 - Response: POST /api/agent/run status=200 time=0.003s
+2026-03-03 21:57:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:57:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 21:57:31 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:57:31 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.014s
+2026-03-03 21:57:31 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:57:31 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.005s
+2026-03-03 21:57:31 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:57:31 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.012s
+2026-03-03 21:57:31 - ai_market - INFO - main.py:24 - Request: DELETE /api/orders/order_0ef95b4b
+2026-03-03 21:57:31 - ai_market - INFO - main.py:30 - Response: DELETE /api/orders/order_0ef95b4b status=200 time=0.013s
+2026-03-03 21:57:31 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:57:32 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.068s
+2026-03-03 21:57:32 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 21:57:32 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.006s
+2026-03-03 21:57:32 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 21:57:32 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.006s
+2026-03-03 21:57:32 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 21:57:32 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.012s
+2026-03-03 21:57:33 - ai_market - INFO - main.py:24 - Request: POST /api/market/initialize
+2026-03-03 21:57:33 - ai_market - INFO - main.py:30 - Response: POST /api/market/initialize status=200 time=0.068s
+2026-03-03 21:57:33 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 21:57:33 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.009s
+2026-03-03 21:57:33 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:57:33 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.015s
+2026-03-03 21:57:33 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:57:33 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.025s
+2026-03-03 21:57:33 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/agent_001
+2026-03-03 21:57:33 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/agent_001 status=200 time=0.010s
+2026-03-03 21:57:33 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/nonexistent
+2026-03-03 21:57:33 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/nonexistent status=200 time=0.008s
+2026-03-03 21:57:33 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 21:57:33 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 21:57:33 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/stock_001
+2026-03-03 21:57:33 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/stock_001 status=200 time=0.005s
+2026-03-03 21:57:33 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/nonexistent
+2026-03-03 21:57:33 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/nonexistent status=200 time=0.005s
+2026-03-03 21:57:49 - ai_market - WARNING - cache.py:31 - Redis 连接失败: Error 61 connecting to localhost:6379. Connection refused.，缓存功能禁用
+2026-03-03 21:58:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:58:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.005s
+2026-03-03 21:58:28 - ai_market - WARNING - cache.py:31 - Redis 连接失败: Error 61 connecting to localhost:6379. Connection refused.，缓存功能禁用
+2026-03-03 21:59:01 - ai_market - WARNING - cache.py:31 - Redis 连接失败: Error 61 connecting to localhost:6379. Connection refused.，缓存功能禁用
+2026-03-03 21:59:02 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 21:59:02 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.031s
+2026-03-03 21:59:02 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 21:59:02 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.012s
+2026-03-03 21:59:02 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:59:02 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.007s
+2026-03-03 21:59:02 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:59:02 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.020s
+2026-03-03 21:59:02 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:59:02 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.017s
+2026-03-03 21:59:02 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:59:02 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.011s
+2026-03-03 21:59:02 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:59:02 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.014s
+2026-03-03 21:59:02 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 21:59:02 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.010s
+2026-03-03 21:59:02 - ai_market - INFO - main.py:24 - Request: POST /api/agent/run
+2026-03-03 21:59:02 - ai_market - INFO - main.py:30 - Response: POST /api/agent/run status=200 time=0.003s
+2026-03-03 21:59:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:59:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.006s
+2026-03-03 21:59:46 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:59:46 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.017s
+2026-03-03 21:59:46 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:59:46 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.005s
+2026-03-03 21:59:46 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:59:46 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.013s
+2026-03-03 21:59:46 - ai_market - INFO - main.py:24 - Request: DELETE /api/orders/order_5fcba4bd
+2026-03-03 21:59:46 - ai_market - INFO - main.py:30 - Response: DELETE /api/orders/order_5fcba4bd status=200 time=0.013s
+2026-03-03 21:59:46 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 21:59:46 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.074s
+2026-03-03 21:59:46 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 21:59:46 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.006s
+2026-03-03 21:59:46 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 21:59:46 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.006s
+2026-03-03 21:59:46 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 21:59:46 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.013s
+2026-03-03 21:59:47 - ai_market - INFO - main.py:24 - Request: POST /api/market/initialize
+2026-03-03 21:59:47 - ai_market - INFO - main.py:30 - Response: POST /api/market/initialize status=200 time=0.060s
+2026-03-03 21:59:47 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 21:59:47 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.011s
+2026-03-03 21:59:47 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:59:47 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.014s
+2026-03-03 21:59:47 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 21:59:47 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.012s
+2026-03-03 21:59:47 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/agent_001
+2026-03-03 21:59:48 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/agent_001 status=200 time=0.017s
+2026-03-03 21:59:48 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/nonexistent
+2026-03-03 21:59:48 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/nonexistent status=200 time=0.009s
+2026-03-03 21:59:48 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 21:59:48 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.004s
+2026-03-03 21:59:48 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/stock_001
+2026-03-03 21:59:48 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/stock_001 status=200 time=0.005s
+2026-03-03 21:59:48 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/nonexistent
+2026-03-03 21:59:48 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/nonexistent status=200 time=0.005s
+2026-03-03 22:00:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:00:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.006s
+2026-03-03 22:00:29 - ai_market - WARNING - cache.py:31 - Redis 连接失败: Error 61 connecting to localhost:6379. Connection refused.，缓存功能禁用
+2026-03-03 22:00:30 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 22:00:30 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.031s
+2026-03-03 22:00:30 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 22:00:30 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.012s
+2026-03-03 22:00:30 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:00:30 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.008s
+2026-03-03 22:00:30 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:00:30 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.022s
+2026-03-03 22:00:30 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:00:30 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.019s
+2026-03-03 22:00:30 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:00:30 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.011s
+2026-03-03 22:00:30 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:00:30 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.013s
+2026-03-03 22:00:30 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:00:30 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.008s
+2026-03-03 22:00:30 - ai_market - INFO - main.py:24 - Request: POST /api/agent/run
+2026-03-03 22:00:30 - ai_market - INFO - main.py:30 - Response: POST /api/agent/run status=200 time=0.002s
+2026-03-03 22:01:13 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 22:01:13 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.016s
+2026-03-03 22:01:13 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 22:01:13 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.005s
+2026-03-03 22:01:13 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 22:01:13 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.012s
+2026-03-03 22:01:13 - ai_market - INFO - main.py:24 - Request: DELETE /api/orders/order_e6bcc913
+2026-03-03 22:01:13 - ai_market - INFO - main.py:30 - Response: DELETE /api/orders/order_e6bcc913 status=200 time=0.007s
+2026-03-03 22:01:13 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 22:01:13 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.012s
+2026-03-03 22:01:13 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 22:01:13 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.004s
+2026-03-03 22:01:13 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 22:01:13 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.005s
+2026-03-03 22:01:13 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:01:13 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.010s
+2026-03-03 22:01:14 - ai_market - INFO - main.py:24 - Request: POST /api/market/initialize
+2026-03-03 22:01:14 - ai_market - INFO - main.py:30 - Response: POST /api/market/initialize status=200 time=0.054s
+2026-03-03 22:01:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:01:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.008s
+2026-03-03 22:01:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:01:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.011s
+2026-03-03 22:01:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:01:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.014s
+2026-03-03 22:01:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/agent_001
+2026-03-03 22:01:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/agent_001 status=200 time=0.009s
+2026-03-03 22:01:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/nonexistent
+2026-03-03 22:01:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/nonexistent status=200 time=0.009s
+2026-03-03 22:01:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:01:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.004s
+2026-03-03 22:01:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/stock_001
+2026-03-03 22:01:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/stock_001 status=200 time=0.005s
+2026-03-03 22:01:14 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/nonexistent
+2026-03-03 22:01:14 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/nonexistent status=200 time=0.013s
+2026-03-03 22:01:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:01:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 22:01:39 - ai_market - WARNING - cache.py:31 - Redis 连接失败: Error 61 connecting to localhost:6379. Connection refused.，缓存功能禁用
+2026-03-03 22:01:39 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 22:01:39 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.027s
+2026-03-03 22:01:39 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 22:01:39 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.012s
+2026-03-03 22:01:39 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:01:39 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.007s
+2026-03-03 22:01:39 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:01:39 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.019s
+2026-03-03 22:01:39 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:01:39 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.020s
+2026-03-03 22:01:39 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:01:39 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.010s
+2026-03-03 22:01:39 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:01:39 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.013s
+2026-03-03 22:01:39 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:01:39 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.008s
+2026-03-03 22:01:39 - ai_market - INFO - main.py:24 - Request: POST /api/agent/run
+2026-03-03 22:01:39 - ai_market - INFO - main.py:30 - Response: POST /api/agent/run status=200 time=0.002s
+2026-03-03 22:02:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:02:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 22:02:30 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 22:02:30 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.015s
+2026-03-03 22:02:30 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 22:02:30 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.005s
+2026-03-03 22:02:30 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 22:02:30 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.011s
+2026-03-03 22:02:30 - ai_market - INFO - main.py:24 - Request: DELETE /api/orders/order_d4a46724
+2026-03-03 22:02:30 - ai_market - INFO - main.py:30 - Response: DELETE /api/orders/order_d4a46724 status=200 time=0.007s
+2026-03-03 22:02:30 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 22:02:30 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.011s
+2026-03-03 22:02:30 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 22:02:30 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.003s
+2026-03-03 22:02:30 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 22:02:30 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.004s
+2026-03-03 22:02:30 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:02:30 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.012s
+2026-03-03 22:02:31 - ai_market - INFO - main.py:24 - Request: POST /api/market/initialize
+2026-03-03 22:02:31 - ai_market - INFO - main.py:30 - Response: POST /api/market/initialize status=200 time=0.056s
+2026-03-03 22:02:31 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:02:31 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.009s
+2026-03-03 22:02:31 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:02:31 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.013s
+2026-03-03 22:02:31 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:02:31 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.013s
+2026-03-03 22:02:31 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/agent_001
+2026-03-03 22:02:31 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/agent_001 status=200 time=0.011s
+2026-03-03 22:02:31 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/nonexistent
+2026-03-03 22:02:31 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/nonexistent status=200 time=0.008s
+2026-03-03 22:02:31 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:02:31 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.004s
+2026-03-03 22:02:31 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/stock_001
+2026-03-03 22:02:31 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/stock_001 status=200 time=0.005s
+2026-03-03 22:02:31 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/nonexistent
+2026-03-03 22:02:31 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/nonexistent status=200 time=0.014s
+2026-03-03 22:02:59 - ai_market - WARNING - cache.py:31 - Redis 连接失败: Error 61 connecting to localhost:6379. Connection refused.，缓存功能禁用
+2026-03-03 22:02:59 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 22:02:59 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.030s
+2026-03-03 22:02:59 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 22:02:59 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.011s
+2026-03-03 22:02:59 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:02:59 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.007s
+2026-03-03 22:02:59 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:02:59 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.020s
+2026-03-03 22:02:59 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:02:59 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.021s
+2026-03-03 22:02:59 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:02:59 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.012s
+2026-03-03 22:02:59 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:02:59 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.016s
+2026-03-03 22:02:59 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:02:59 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.011s
+2026-03-03 22:02:59 - ai_market - INFO - main.py:24 - Request: POST /api/agent/run
+2026-03-03 22:02:59 - ai_market - INFO - main.py:30 - Response: POST /api/agent/run status=200 time=0.003s
+2026-03-03 22:03:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:03:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.005s
+2026-03-03 22:04:10 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 22:04:10 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.023s
+2026-03-03 22:04:10 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 22:04:10 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.004s
+2026-03-03 22:04:10 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 22:04:10 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.012s
+2026-03-03 22:04:10 - ai_market - INFO - main.py:24 - Request: DELETE /api/orders/order_e585727c
+2026-03-03 22:04:10 - ai_market - INFO - main.py:30 - Response: DELETE /api/orders/order_e585727c status=200 time=0.011s
+2026-03-03 22:04:10 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 22:04:10 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.012s
+2026-03-03 22:04:10 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 22:04:10 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.004s
+2026-03-03 22:04:10 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 22:04:10 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.016s
+2026-03-03 22:04:10 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:04:10 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.015s
+2026-03-03 22:04:12 - ai_market - INFO - main.py:24 - Request: POST /api/market/initialize
+2026-03-03 22:04:12 - ai_market - INFO - main.py:30 - Response: POST /api/market/initialize status=200 time=0.054s
+2026-03-03 22:04:12 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:04:12 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.008s
+2026-03-03 22:04:12 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:04:12 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.013s
+2026-03-03 22:04:12 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:04:12 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.018s
+2026-03-03 22:04:12 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/agent_001
+2026-03-03 22:04:12 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/agent_001 status=200 time=0.010s
+2026-03-03 22:04:12 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/nonexistent
+2026-03-03 22:04:12 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/nonexistent status=200 time=0.008s
+2026-03-03 22:04:12 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:04:12 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.004s
+2026-03-03 22:04:12 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/stock_001
+2026-03-03 22:04:12 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/stock_001 status=200 time=0.005s
+2026-03-03 22:04:12 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/nonexistent
+2026-03-03 22:04:12 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/nonexistent status=200 time=0.004s
+2026-03-03 22:04:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:04:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.005s
+2026-03-03 22:05:14 - ai_market - WARNING - cache.py:31 - Redis 连接失败: Error 61 connecting to localhost:6379. Connection refused.，缓存功能禁用
+2026-03-03 22:05:14 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 22:05:14 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.034s
+2026-03-03 22:05:14 - ai_market - INFO - main.py:24 - Request: POST /api/agent/decision
+2026-03-03 22:05:14 - ai_market - INFO - main.py:30 - Response: POST /api/agent/decision status=200 time=0.013s
+2026-03-03 22:05:14 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:05:14 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.008s
+2026-03-03 22:05:14 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:05:14 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.021s
+2026-03-03 22:05:14 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:05:14 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.019s
+2026-03-03 22:05:14 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:05:14 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.011s
+2026-03-03 22:05:14 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:05:14 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.015s
+2026-03-03 22:05:14 - ai_market - INFO - main.py:24 - Request: POST /api/agent/action
+2026-03-03 22:05:14 - ai_market - INFO - main.py:30 - Response: POST /api/agent/action status=200 time=0.009s
+2026-03-03 22:05:14 - ai_market - INFO - main.py:24 - Request: POST /api/agent/run
+2026-03-03 22:05:14 - ai_market - INFO - main.py:30 - Response: POST /api/agent/run status=200 time=0.003s
+2026-03-03 22:05:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:05:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.005s
+2026-03-03 22:05:52 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 22:05:52 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.016s
+2026-03-03 22:05:52 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 22:05:52 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.005s
+2026-03-03 22:05:52 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 22:05:52 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.015s
+2026-03-03 22:05:52 - ai_market - INFO - main.py:24 - Request: DELETE /api/orders/order_e8ecd6bd
+2026-03-03 22:05:52 - ai_market - INFO - main.py:30 - Response: DELETE /api/orders/order_e8ecd6bd status=200 time=0.009s
+2026-03-03 22:05:52 - ai_market - INFO - main.py:24 - Request: POST /api/orders
+2026-03-03 22:05:52 - ai_market - INFO - main.py:30 - Response: POST /api/orders status=200 time=0.015s
+2026-03-03 22:05:52 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 22:05:52 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.005s
+2026-03-03 22:05:52 - ai_market - INFO - main.py:24 - Request: GET /api/orders
+2026-03-03 22:05:52 - ai_market - INFO - main.py:30 - Response: GET /api/orders status=200 time=0.005s
+2026-03-03 22:05:52 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:05:52 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.012s
+2026-03-03 22:05:53 - ai_market - INFO - main.py:24 - Request: POST /api/market/initialize
+2026-03-03 22:05:53 - ai_market - INFO - main.py:30 - Response: POST /api/market/initialize status=200 time=0.070s
+2026-03-03 22:05:53 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:05:53 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.008s
+2026-03-03 22:05:53 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:05:53 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.013s
+2026-03-03 22:05:53 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:05:53 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.013s
+2026-03-03 22:05:53 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/agent_001
+2026-03-03 22:05:53 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/agent_001 status=200 time=0.011s
+2026-03-03 22:05:53 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents/nonexistent
+2026-03-03 22:05:53 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents/nonexistent status=200 time=0.009s
+2026-03-03 22:05:53 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:05:53 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.004s
+2026-03-03 22:05:53 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/stock_001
+2026-03-03 22:05:53 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/stock_001 status=200 time=0.005s
+2026-03-03 22:05:53 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks/nonexistent
+2026-03-03 22:05:53 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks/nonexistent status=200 time=0.018s
+2026-03-03 22:06:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:06:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 22:07:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:07:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 22:07:40 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:07:40 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.002s
+2026-03-03 22:08:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:08:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 22:09:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:09:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 22:10:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:10:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 22:10:18 - ai_market - INFO - main.py:24 - Request: GET /health
+2026-03-03 22:10:18 - ai_market - INFO - main.py:30 - Response: GET /health status=200 time=0.001s
+2026-03-03 22:10:19 - ai_market - WARNING - cache.py:31 - Redis 连接失败: Error 61 connecting to localhost:6379. Connection refused.，缓存功能禁用
+2026-03-03 22:10:19 - ai_market - INFO - main.py:32 - Request: POST /api/agent/decision
+2026-03-03 22:10:19 - ai_market - INFO - main.py:38 - Response: POST /api/agent/decision status=200 time=0.029s
+2026-03-03 22:10:19 - ai_market - INFO - main.py:32 - Request: POST /api/agent/decision
+2026-03-03 22:10:19 - ai_market - INFO - main.py:38 - Response: POST /api/agent/decision status=200 time=0.012s
+2026-03-03 22:10:19 - ai_market - INFO - main.py:32 - Request: POST /api/agent/action
+2026-03-03 22:10:19 - ai_market - INFO - main.py:38 - Response: POST /api/agent/action status=200 time=0.008s
+2026-03-03 22:10:19 - ai_market - INFO - main.py:32 - Request: POST /api/agent/action
+2026-03-03 22:10:19 - ai_market - INFO - main.py:38 - Response: POST /api/agent/action status=200 time=0.021s
+2026-03-03 22:10:19 - ai_market - INFO - main.py:32 - Request: POST /api/agent/action
+2026-03-03 22:10:19 - ai_market - INFO - main.py:38 - Response: POST /api/agent/action status=200 time=0.018s
+2026-03-03 22:10:19 - ai_market - INFO - main.py:32 - Request: POST /api/agent/action
+2026-03-03 22:10:19 - ai_market - INFO - main.py:38 - Response: POST /api/agent/action status=200 time=0.012s
+2026-03-03 22:10:19 - ai_market - INFO - main.py:32 - Request: POST /api/agent/action
+2026-03-03 22:10:19 - ai_market - INFO - main.py:38 - Response: POST /api/agent/action status=200 time=0.017s
+2026-03-03 22:10:19 - ai_market - INFO - main.py:32 - Request: POST /api/agent/action
+2026-03-03 22:10:19 - ai_market - INFO - main.py:38 - Response: POST /api/agent/action status=200 time=0.011s
+2026-03-03 22:10:19 - ai_market - INFO - main.py:32 - Request: POST /api/agent/run
+2026-03-03 22:10:19 - ai_market - INFO - main.py:38 - Response: POST /api/agent/run status=200 time=0.003s
+2026-03-03 22:11:11 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:11:11 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.005s
+2026-03-03 22:11:14 - ai_market - INFO - main.py:32 - Request: POST /api/orders
+2026-03-03 22:11:14 - ai_market - INFO - main.py:38 - Response: POST /api/orders status=200 time=0.018s
+2026-03-03 22:11:14 - ai_market - INFO - main.py:32 - Request: POST /api/orders
+2026-03-03 22:11:14 - ai_market - INFO - main.py:38 - Response: POST /api/orders status=200 time=0.005s
+2026-03-03 22:11:14 - ai_market - INFO - main.py:32 - Request: POST /api/orders
+2026-03-03 22:11:14 - ai_market - INFO - main.py:38 - Response: POST /api/orders status=200 time=0.015s
+2026-03-03 22:11:14 - ai_market - INFO - main.py:32 - Request: DELETE /api/orders/order_374655ef
+2026-03-03 22:11:14 - ai_market - INFO - main.py:38 - Response: DELETE /api/orders/order_374655ef status=200 time=0.010s
+2026-03-03 22:11:14 - ai_market - INFO - main.py:32 - Request: POST /api/orders
+2026-03-03 22:11:14 - ai_market - INFO - main.py:38 - Response: POST /api/orders status=200 time=0.015s
+2026-03-03 22:11:14 - ai_market - INFO - main.py:32 - Request: GET /api/orders
+2026-03-03 22:11:14 - ai_market - INFO - main.py:38 - Response: GET /api/orders status=200 time=0.005s
+2026-03-03 22:11:14 - ai_market - INFO - main.py:32 - Request: GET /api/orders
+2026-03-03 22:11:14 - ai_market - INFO - main.py:38 - Response: GET /api/orders status=200 time=0.005s
+2026-03-03 22:11:14 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 22:11:14 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.013s
+2026-03-03 22:11:15 - ai_market - INFO - main.py:32 - Request: POST /api/market/initialize
+2026-03-03 22:11:15 - ai_market - INFO - main.py:38 - Response: POST /api/market/initialize status=200 time=0.088s
+2026-03-03 22:11:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 22:11:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.027s
+2026-03-03 22:11:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/agents
+2026-03-03 22:11:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/agents status=200 time=0.036s
+2026-03-03 22:11:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/agents
+2026-03-03 22:11:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/agents status=200 time=0.014s
+2026-03-03 22:11:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/agents/agent_001
+2026-03-03 22:11:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/agents/agent_001 status=200 time=0.012s
+2026-03-03 22:11:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/agents/nonexistent
+2026-03-03 22:11:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/agents/nonexistent status=200 time=0.009s
+2026-03-03 22:11:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 22:11:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 22:11:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_001
+2026-03-03 22:11:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_001 status=200 time=0.007s
+2026-03-03 22:11:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/nonexistent
+2026-03-03 22:11:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/nonexistent status=200 time=0.024s
+2026-03-03 22:11:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:11:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.005s
+2026-03-03 22:12:11 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:12:11 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 22:12:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:12:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.005s
+2026-03-03 22:12:59 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:12:59 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.003s
+2026-03-03 22:13:03 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:13:03 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.002s
+2026-03-03 22:13:09 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:13:09 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.002s
+2026-03-03 22:13:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:13:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 22:13:30 - ai_market - INFO - main.py:24 - Request: POST /api/market/initialize
+2026-03-03 22:13:30 - ai_market - INFO - main.py:30 - Response: POST /api/market/initialize status=200 time=0.072s
+2026-03-03 22:13:30 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:13:30 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.004s
+2026-03-03 22:13:30 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:13:30 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.004s
+2026-03-03 22:13:37 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:13:37 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.004s
+2026-03-03 22:13:43 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:13:43 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.006s
+2026-03-03 22:14:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:14:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.005s
+2026-03-03 22:14:31 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:14:31 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.011s
+2026-03-03 22:14:31 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:14:31 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.005s
+2026-03-03 22:14:31 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:14:31 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 22:14:32 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:14:32 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.006s
+2026-03-03 22:14:33 - ai_market - INFO - main.py:24 - Request: GET /api/chat/public
+2026-03-03 22:14:33 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:14:33 - ai_market - INFO - main.py:30 - Response: GET /api/chat/public status=200 time=0.006s
+2026-03-03 22:14:33 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.010s
+2026-03-03 22:14:34 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:14:34 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.007s
+2026-03-03 22:14:34 - ai_market - INFO - main.py:24 - Request: GET /api/chat/public
+2026-03-03 22:14:34 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:14:34 - ai_market - INFO - main.py:30 - Response: GET /api/chat/public status=200 time=0.006s
+2026-03-03 22:14:34 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.010s
+2026-03-03 22:14:35 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:14:35 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.006s
+2026-03-03 22:14:36 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:14:36 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.007s
+2026-03-03 22:14:38 - ai_market - INFO - main.py:24 - Request: POST /api/market/run_day
+2026-03-03 22:14:40 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:14:40 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.008s
+2026-03-03 22:14:40 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:14:40 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 22:14:40 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:14:40 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.002s
+2026-03-03 22:14:42 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:14:42 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.005s
+2026-03-03 22:14:42 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:14:42 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.008s
+2026-03-03 22:14:43 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:14:43 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 22:14:45 - ai_market - INFO - main.py:24 - Request: POST /api/market/run_day
+2026-03-03 22:15:08 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:15:08 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.006s
+2026-03-03 22:15:09 - ai_market - INFO - main.py:24 - Request: GET /api/chat/public
+2026-03-03 22:15:09 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:15:09 - ai_market - INFO - main.py:30 - Response: GET /api/chat/public status=200 time=0.005s
+2026-03-03 22:15:09 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.013s
+2026-03-03 22:15:09 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:15:09 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.005s
+2026-03-03 22:15:11 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:15:11 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.007s
+2026-03-03 22:15:12 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:15:12 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.007s
+2026-03-03 22:15:12 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:15:12 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 22:15:12 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:15:12 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.002s
+2026-03-03 22:15:43 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:15:43 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.006s
+2026-03-03 22:15:43 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:15:43 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 22:15:43 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:15:43 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.002s
+2026-03-03 22:15:43 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:15:43 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.005s
+2026-03-03 22:15:51 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:15:51 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.004s
+2026-03-03 22:15:55 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:15:55 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 22:16:13 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:16:13 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.005s
+2026-03-03 22:16:13 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:16:13 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 22:16:13 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:16:13 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.002s
+2026-03-03 22:16:43 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:16:43 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.004s
+2026-03-03 22:16:43 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:16:43 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.004s
+2026-03-03 22:16:43 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:16:43 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 22:16:43 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:16:43 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 22:17:12 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:17:12 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.005s
+2026-03-03 22:17:12 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:17:12 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 22:17:12 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:17:12 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 22:17:43 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:17:43 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.005s
+2026-03-03 22:17:43 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:17:43 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 22:17:43 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:17:43 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.002s
+2026-03-03 22:17:43 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:17:43 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 22:18:13 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:18:13 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.004s
+2026-03-03 22:18:13 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:18:13 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 22:18:13 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:18:13 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 22:18:43 - ai_market - INFO - main.py:24 - Request: GET /api/market/agents
+2026-03-03 22:18:43 - ai_market - INFO - main.py:30 - Response: GET /api/market/agents status=200 time=0.004s
+2026-03-03 22:19:02 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:19:02 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.003s
+2026-03-03 22:19:02 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:19:02 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.004s
+2026-03-03 22:19:02 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:19:02 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.002s
+2026-03-03 22:19:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/status
+2026-03-03 22:19:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/status status=200 time=0.005s
+2026-03-03 22:19:16 - ai_market - INFO - main.py:24 - Request: GET /api/market/stocks
+2026-03-03 22:19:16 - ai_market - INFO - main.py:30 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 22:19:16 - ai_market - INFO - main.py:24 - Request: GET /api/trades
+2026-03-03 22:19:16 - ai_market - INFO - main.py:30 - Response: GET /api/trades status=200 time=0.002s
+2026-03-03 22:21:52 - ai_market - INFO - main.py:30 - Response: POST /api/market/run_day status=200 time=434.206s
+2026-03-03 22:22:01 - ai_market - INFO - main.py:30 - Response: POST /api/market/run_day status=200 time=436.249s
+2026-03-03 23:01:32 - ai_market - WARNING - cache.py:31 - Redis 连接失败: Error 61 connecting to localhost:6379. Connection refused.，缓存功能禁用
+2026-03-03 23:01:33 - ai_market - INFO - main.py:65 - AI Market API 启动中...
+2026-03-03 23:01:33 - ai_market - INFO - main.py:67 - 数据库初始化完成
+2026-03-03 23:01:34 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:01:34 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.039s
+2026-03-03 23:01:39 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:01:39 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:01:41 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:01:41 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.012s
+2026-03-03 23:01:44 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:01:44 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:01:46 - ai_market - INFO - main.py:32 - Request: POST /api/market/run_day
+2026-03-03 23:01:49 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:01:49 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.004s
+2026-03-03 23:01:54 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:01:54 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:01:59 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:01:59 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:02:04 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:02:04 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.004s
+2026-03-03 23:02:09 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:02:09 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:02:14 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:02:14 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:02:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:02:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.006s
+2026-03-03 23:02:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:02:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 23:02:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:02:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.009s
+2026-03-03 23:02:19 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:02:19 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.004s
+2026-03-03 23:02:24 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:02:24 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:02:29 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:02:29 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:02:34 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:02:34 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:02:39 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:02:39 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:02:44 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:02:44 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:02:49 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:02:49 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:02:54 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:02:54 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:02:59 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:02:59 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:03:04 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:03:04 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:03:09 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:03:09 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:03:14 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:03:14 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.004s
+2026-03-03 23:03:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:03:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.005s
+2026-03-03 23:03:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:03:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 23:03:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:03:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.002s
+2026-03-03 23:03:19 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:03:19 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:03:24 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:03:24 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:03:29 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:03:29 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:03:34 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:03:34 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:03:39 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:03:39 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:03:44 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:03:44 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:03:49 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:03:49 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:03:54 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:03:54 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:03:59 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:03:59 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:04:04 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:04:04 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:04:09 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:04:09 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:04:14 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:04:14 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:04:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:04:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.006s
+2026-03-03 23:04:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:04:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 23:04:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:04:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.004s
+2026-03-03 23:04:19 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:04:19 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:04:24 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:04:24 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:04:29 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:04:29 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:04:34 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:04:34 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:04:39 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:04:39 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:04:44 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:04:44 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:04:49 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:04:49 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:04:54 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:04:54 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:04:59 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:04:59 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:05:04 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:05:04 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:05:09 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:05:09 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:05:12 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/quote
+2026-03-03 23:05:12 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/quote status=404 time=0.001s
+2026-03-03 23:05:14 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:05:14 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:05:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:05:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.006s
+2026-03-03 23:05:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:05:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.004s
+2026-03-03 23:05:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:05:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 23:05:19 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:05:19 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.004s
+2026-03-03 23:05:24 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:05:24 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:05:29 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:05:29 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:05:38 - ai_market - WARNING - cache.py:31 - Redis 连接失败: Error 61 connecting to localhost:6379. Connection refused.，缓存功能禁用
+2026-03-03 23:05:38 - ai_market - INFO - main.py:65 - AI Market API 启动中...
+2026-03-03 23:05:38 - ai_market - INFO - main.py:67 - 数据库初始化完成
+2026-03-03 23:05:39 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:05:39 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.040s
+2026-03-03 23:05:40 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:05:41 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.009s
+2026-03-03 23:05:44 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:05:44 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:05:47 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:05:47 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.011s
+2026-03-03 23:05:49 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:05:49 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:05:54 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:05:54 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:05:56 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/quote
+2026-03-03 23:05:56 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/quote status=200 time=0.007s
+2026-03-03 23:05:59 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:05:59 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:06:03 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:06:03 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:06:04 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:06:04 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:06:09 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:06:09 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:06:13 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:06:13 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.003s
+2026-03-03 23:06:14 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:06:14 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.004s
+2026-03-03 23:06:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:06:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.007s
+2026-03-03 23:06:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:06:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 23:06:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:06:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 23:06:19 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:06:19 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:06:24 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:06:24 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:06:29 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:06:29 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:06:34 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:06:34 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:06:35 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:06:35 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.004s
+2026-03-03 23:06:35 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:06:35 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.002s
+2026-03-03 23:06:39 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:06:39 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.004s
+2026-03-03 23:06:44 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:06:44 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:06:49 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:06:49 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.004s
+2026-03-03 23:06:54 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:06:54 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:06:59 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:06:59 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:07:04 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:07:04 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:07:09 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:07:09 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.004s
+2026-03-03 23:07:14 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:07:14 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:07:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:07:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.007s
+2026-03-03 23:07:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:07:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.006s
+2026-03-03 23:07:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:07:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.002s
+2026-03-03 23:07:19 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:07:19 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:07:24 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:07:24 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:07:29 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:07:29 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:07:34 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:07:34 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:07:39 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:07:39 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:07:44 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:07:44 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:07:49 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:07:49 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:07:54 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:07:54 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:07:59 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:07:59 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:08:04 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:08:04 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:08:09 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:08:09 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:08:14 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:08:14 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:08:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:08:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.005s
+2026-03-03 23:08:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:08:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.004s
+2026-03-03 23:08:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:08:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.002s
+2026-03-03 23:08:19 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:08:19 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:08:22 - ai_market - INFO - main.py:32 - Request: GET /api/market/agents
+2026-03-03 23:08:22 - ai_market - INFO - main.py:38 - Response: GET /api/market/agents status=200 time=0.011s
+2026-03-03 23:08:24 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:08:24 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:08:29 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:08:29 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:08:33 - ai_market - INFO - main.py:32 - Request: POST /api/market/run_day
+2026-03-03 23:08:34 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:08:34 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.005s
+2026-03-03 23:08:39 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:08:39 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:08:44 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:08:44 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:08:49 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:08:49 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:08:54 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:08:54 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:08:59 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:08:59 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:09:04 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:09:04 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:09:09 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:09:09 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:09:14 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:09:14 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:09:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:09:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.007s
+2026-03-03 23:09:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:09:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.006s
+2026-03-03 23:09:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:09:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 23:09:19 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:09:19 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:09:24 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:09:24 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:09:29 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:09:29 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:09:34 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:09:34 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:09:39 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:09:39 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:09:44 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:09:44 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:09:49 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:09:49 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:09:54 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:09:54 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:09:59 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:09:59 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:10:04 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:10:04 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:10:09 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:10:09 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:10:14 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:10:14 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:10:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:10:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.008s
+2026-03-03 23:10:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:10:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 23:10:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:10:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 23:10:19 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:10:19 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:10:24 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:10:24 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:10:29 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:10:29 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:10:34 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:10:34 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.003s
+2026-03-03 23:10:34 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:10:34 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.002s
+2026-03-03 23:10:34 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:10:34 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:10:39 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:10:39 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:10:44 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:10:44 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:10:49 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:10:49 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:10:54 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:10:54 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:10:59 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:10:59 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:11:04 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:11:04 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.004s
+2026-03-03 23:11:09 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:11:09 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:11:14 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:11:14 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:11:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:11:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.005s
+2026-03-03 23:11:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:11:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.006s
+2026-03-03 23:11:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:11:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 23:11:19 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:11:19 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:11:24 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:11:24 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:11:29 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:11:29 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:11:34 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:11:34 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.004s
+2026-03-03 23:11:39 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:11:39 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:11:44 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:11:44 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:11:49 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:11:49 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:11:54 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:11:54 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:11:59 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:11:59 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:12:04 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:12:04 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:12:09 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:12:09 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:12:14 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:12:14 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:12:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:12:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.011s
+2026-03-03 23:12:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:12:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 23:12:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:12:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 23:12:19 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:12:19 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:12:24 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:12:24 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.003s
+2026-03-03 23:12:29 - ai_market - INFO - main.py:32 - Request: GET /api/chat/public
+2026-03-03 23:12:29 - ai_market - INFO - main.py:38 - Response: GET /api/chat/public status=200 time=0.002s
+2026-03-03 23:12:43 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:12:43 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.004s
+2026-03-03 23:13:04 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:13:04 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.004s
+2026-03-03 23:13:05 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:13:05 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.004s
+2026-03-03 23:13:05 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:13:05 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 23:13:05 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:13:05 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 23:13:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:13:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.006s
+2026-03-03 23:13:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:13:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.006s
+2026-03-03 23:13:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:13:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 23:13:27 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:13:27 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.004s
+2026-03-03 23:13:29 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:13:29 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.004s
+2026-03-03 23:13:50 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:13:50 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.006s
+2026-03-03 23:14:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:14:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.004s
+2026-03-03 23:14:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:14:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 23:14:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:14:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 23:14:29 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:14:29 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 23:14:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/history
+2026-03-03 23:14:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:14:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:14:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/quote
+2026-03-03 23:14:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/history status=200 time=0.010s
+2026-03-03 23:14:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/history
+2026-03-03 23:14:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.016s
+2026-03-03 23:14:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.019s
+2026-03-03 23:14:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/quote status=200 time=0.019s
+2026-03-03 23:14:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:14:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:14:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/history status=200 time=0.010s
+2026-03-03 23:14:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/quote
+2026-03-03 23:14:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.009s
+2026-03-03 23:14:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/quote status=200 time=0.014s
+2026-03-03 23:14:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.015s
+2026-03-03 23:14:57 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:14:57 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:14:57 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:14:57 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:15:00 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:15:00 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:15:00 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:15:00 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:15:03 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:15:03 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:15:03 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:15:03 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:15:06 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:15:06 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:15:06 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:15:06 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:15:09 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:15:09 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:15:09 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:15:09 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:17:10 - ai_market - WARNING - cache.py:31 - Redis 连接失败: Error 61 connecting to localhost:6379. Connection refused.，缓存功能禁用
+2026-03-03 23:17:10 - ai_market - INFO - main.py:65 - AI Market API 启动中...
+2026-03-03 23:17:10 - ai_market - INFO - main.py:67 - 数据库初始化完成
+2026-03-03 23:17:11 - ai_market - INFO - main.py:32 - Request: GET /health
+2026-03-03 23:17:11 - ai_market - INFO - main.py:38 - Response: GET /health status=200 time=0.002s
+2026-03-03 23:17:12 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:17:12 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:17:12 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.050s
+2026-03-03 23:17:12 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.054s
+2026-03-03 23:17:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:17:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:17:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:17:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:17:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:17:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.014s
+2026-03-03 23:17:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:17:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.006s
+2026-03-03 23:17:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:17:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.006s
+2026-03-03 23:17:18 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:17:18 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:17:18 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:17:18 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.006s
+2026-03-03 23:17:21 - ai_market - INFO - main.py:32 - Request: POST /api/market/run_day
+2026-03-03 23:17:21 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:17:21 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:17:21 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:17:21 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:17:24 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:17:24 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:17:24 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:17:24 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:17:27 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:17:27 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:17:27 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:17:27 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:17:29 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:17:29 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.006s
+2026-03-03 23:17:30 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:17:30 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:17:30 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:17:30 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:17:33 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:17:33 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:17:33 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:17:33 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:17:36 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:17:36 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:17:36 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:17:36 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:17:39 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:17:39 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:17:39 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:17:39 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:17:42 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:17:42 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:17:42 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:17:42 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:17:45 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:17:45 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:17:45 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:17:45 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:17:48 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:17:48 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:17:48 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:17:48 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.006s
+2026-03-03 23:17:51 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:17:51 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:17:51 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:17:51 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:17:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:17:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:17:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:17:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:17:57 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:17:57 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:17:57 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:17:57 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:18:00 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:00 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:00 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:18:00 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:18:03 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:03 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:03 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:18:03 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:18:06 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:06 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:06 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.006s
+2026-03-03 23:18:06 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.007s
+2026-03-03 23:18:09 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:09 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:09 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:18:09 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:18:12 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:12 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:12 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:18:12 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.006s
+2026-03-03 23:18:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:18:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:18:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:18:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.005s
+2026-03-03 23:18:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:18:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 23:18:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:18:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.002s
+2026-03-03 23:18:18 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:18 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:18 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:18:18 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:18:21 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:21 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:21 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:18:21 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:18:24 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:24 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:24 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.059s
+2026-03-03 23:18:24 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.059s
+2026-03-03 23:18:27 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:27 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:27 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:18:27 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:18:29 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:18:29 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 23:18:30 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:30 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:30 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:18:30 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:18:33 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:33 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:33 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:18:33 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:18:36 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:36 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:36 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:18:36 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:18:39 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:39 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:39 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:18:39 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:18:42 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:42 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:42 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:18:42 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:18:45 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:45 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:45 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:18:45 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:18:48 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:48 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:48 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.008s
+2026-03-03 23:18:48 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.010s
+2026-03-03 23:18:51 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:51 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:51 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:18:51 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:18:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:18:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:18:57 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:18:57 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:18:57 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:18:57 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:19:00 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:00 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:00 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:19:00 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.006s
+2026-03-03 23:19:03 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:03 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:03 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:19:03 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:19:06 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:06 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:06 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:19:06 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:19:09 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:09 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:09 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:19:09 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:19:10 - ai_market - INFO - main.py:32 - Request: GET /health
+2026-03-03 23:19:10 - ai_market - INFO - main.py:38 - Response: GET /health status=200 time=0.001s
+2026-03-03 23:19:12 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:12 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:12 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:19:12 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:19:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:19:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:19:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:19:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.007s
+2026-03-03 23:19:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:19:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 23:19:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:19:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 23:19:18 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:18 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:18 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:19:18 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:19:21 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:21 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:21 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:19:21 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:19:24 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:24 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.003s
+2026-03-03 23:19:24 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:24 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:24 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:19:24 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:19:27 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:27 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:27 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:19:27 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:19:29 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:19:29 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.007s
+2026-03-03 23:19:30 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:30 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:30 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.006s
+2026-03-03 23:19:30 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.008s
+2026-03-03 23:19:32 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:32 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.002s
+2026-03-03 23:19:33 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:33 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:33 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:19:33 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:19:36 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:36 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:36 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:19:36 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:19:39 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:39 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:39 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:19:39 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:19:42 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:42 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:42 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:19:42 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:19:45 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:45 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:45 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:19:45 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:19:48 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:48 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:48 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:19:48 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:19:51 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:51 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:51 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:19:51 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:19:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:19:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:19:57 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:19:57 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:19:57 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:19:57 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:20:00 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:00 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:00 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:00 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:20:03 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:03 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:03 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:03 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:20:06 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:06 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:06 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:06 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:20:09 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:09 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:09 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:09 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:20:12 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:12 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:12 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:12 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:20:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:20:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:20:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.006s
+2026-03-03 23:20:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:20:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 23:20:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:20:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 23:20:18 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:18 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:18 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.006s
+2026-03-03 23:20:18 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:20:21 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:21 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:21 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:21 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:20:24 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:24 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:24 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:24 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:20:27 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:27 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:27 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:27 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:20:29 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:20:29 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 23:20:30 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:30 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:30 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:30 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:20:33 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:33 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:33 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:33 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:20:36 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:36 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:36 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:36 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:20:39 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:39 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:39 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:39 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:20:42 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:42 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:42 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:42 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:20:45 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:45 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:45 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:45 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:20:48 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:48 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:48 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:20:48 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.004s
+2026-03-03 23:20:49 - ai_market - INFO - main.py:32 - Request: GET /health
+2026-03-03 23:20:49 - ai_market - INFO - main.py:38 - Response: GET /health status=200 time=0.002s
+2026-03-03 23:20:51 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:51 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:51 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:51 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:20:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.004s
+2026-03-03 23:20:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:20:57 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:20:57 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:20:57 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:20:57 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:21:00 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:21:00 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:21:00 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:21:00 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:21:03 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:21:03 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:21:03 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:21:03 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:21:06 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:21:06 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:21:06 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.007s
+2026-03-03 23:21:06 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.006s
+2026-03-03 23:21:09 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:21:09 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:21:09 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:21:09 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.004s
+2026-03-03 23:21:12 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:21:12 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:21:12 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.005s
+2026-03-03 23:21:12 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.005s
+2026-03-03 23:21:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/depth
+2026-03-03 23:21:15 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0001/trades
+2026-03-03 23:21:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/depth status=200 time=0.009s
+2026-03-03 23:21:15 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0001/trades status=200 time=0.008s
+2026-03-03 23:21:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:21:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.004s
+2026-03-03 23:21:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:21:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.004s
+2026-03-03 23:21:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:21:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.002s
+2026-03-03 23:21:18 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0007/history
+2026-03-03 23:21:18 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0007/depth
+2026-03-03 23:21:18 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0007/trades
+2026-03-03 23:21:18 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0007/quote
+2026-03-03 23:21:18 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0007/history status=200 time=0.008s
+2026-03-03 23:21:18 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0007/depth status=200 time=0.009s
+2026-03-03 23:21:18 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0007/history
+2026-03-03 23:21:18 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0007/trades status=200 time=0.014s
+2026-03-03 23:21:18 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0007/depth
+2026-03-03 23:21:18 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0007/quote status=200 time=0.018s
+2026-03-03 23:21:18 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0007/trades
+2026-03-03 23:21:18 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0007/quote
+2026-03-03 23:21:18 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0007/history status=200 time=0.014s
+2026-03-03 23:21:18 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0007/depth status=200 time=0.010s
+2026-03-03 23:21:18 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0007/trades status=200 time=0.013s
+2026-03-03 23:21:18 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0007/quote status=200 time=0.010s
+2026-03-03 23:21:21 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0007/depth
+2026-03-03 23:21:21 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0007/trades
+2026-03-03 23:21:21 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0007/trades status=200 time=0.004s
+2026-03-03 23:21:21 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0007/depth status=200 time=0.005s
+2026-03-03 23:21:24 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0007/depth
+2026-03-03 23:21:24 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks/stock_0007/trades
+2026-03-03 23:21:24 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0007/depth status=200 time=0.006s
+2026-03-03 23:21:24 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks/stock_0007/trades status=200 time=0.005s
+2026-03-03 23:21:29 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:21:29 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.006s
+2026-03-03 23:22:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:22:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.006s
+2026-03-03 23:22:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:22:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 23:22:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:22:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 23:22:29 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:22:29 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.005s
+2026-03-03 23:22:39 - ai_market - INFO - main.py:32 - Request: GET /health
+2026-03-03 23:22:39 - ai_market - INFO - main.py:38 - Response: GET /health status=200 time=0.001s
+2026-03-03 23:22:54 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:22:54 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.004s
+2026-03-03 23:23:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:23:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.006s
+2026-03-03 23:23:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:23:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.004s
+2026-03-03 23:23:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:23:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.003s
+2026-03-03 23:23:29 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:23:29 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.004s
+2026-03-03 23:24:01 - ai_market - INFO - main.py:32 - Request: POST /api/market/run_day
+2026-03-03 23:24:03 - ai_market - INFO - main.py:38 - Response: POST /api/market/run_day status=200 time=1.737s
+2026-03-03 23:24:08 - ai_market - INFO - main.py:32 - Request: POST /api/market/run_day
+2026-03-03 23:24:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/status
+2026-03-03 23:24:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/status status=200 time=0.006s
+2026-03-03 23:24:16 - ai_market - INFO - main.py:32 - Request: GET /api/market/stocks
+2026-03-03 23:24:16 - ai_market - INFO - main.py:38 - Response: GET /api/market/stocks status=200 time=0.018s
+2026-03-03 23:24:16 - ai_market - INFO - main.py:32 - Request: GET /api/trades
+2026-03-03 23:24:16 - ai_market - INFO - main.py:38 - Response: GET /api/trades status=200 time=0.003s
