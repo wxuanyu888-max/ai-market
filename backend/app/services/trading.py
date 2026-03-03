@@ -150,6 +150,33 @@ class TradingService:
             Order.status == "pending"
         ).order_by(Order.price, Order.created_at).all()
 
+        # ====== 做市商机制：当没有卖单时，从agent_market创建卖单 ======
+        if not sell_orders and buy_orders:
+            # 获取股票信息和agent_market的持仓
+            stock = self.db.query(Stock).filter(Stock.id == stock_id).first()
+            if stock:
+                market_holding = self.db.query(Holding).filter(
+                    Holding.agent_id == "agent_market",
+                    Holding.stock_id == stock_id
+                ).first()
+
+                if market_holding and market_holding.quantity > 0:
+                    # 为agent_market创建卖单
+                    # 卖单价格 = 当前股价，确保与买单匹配
+                    market_sell_order = Order(
+                        id=f"order_market_{stock_id}_{uuid.uuid4().hex[:8]}",
+                        agent_id="agent_market",
+                        stock_id=stock_id,
+                        order_type="sell",
+                        price=stock.price,  # 使用当前市场价格
+                        quantity=market_holding.quantity,  # 挂出全部持仓
+                        filled_quantity=0,
+                        status="pending"
+                    )
+                    self.db.add(market_sell_order)
+                    self.db.flush()  # 刷新以获取ID
+                    sell_orders = [market_sell_order]
+
         if not buy_orders or not sell_orders:
             return []
 

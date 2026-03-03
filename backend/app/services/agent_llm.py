@@ -26,10 +26,14 @@ class AgentLLMService:
         # 自动检测 provider
         if provider:
             self.provider = provider
-        elif self.api_key.startswith("sk-anp-"):
-            # Anthropic API key 格式
+        elif self.api_key.startswith("sk-ant-") or self.api_key.startswith("sk-anp-"):
+            # Anthropic API key 格式 (sk-ant-, sk-anp-)
             self.provider = "anthropic"
             self.base_url = base_url or os.environ.get("ANTHROPIC_BASE_URL", "https://api.anthropic.com/v1")
+        elif self.api_key.startswith("sk-cp-"):
+            # sk-cp- 是 MiniMax 的 API key 格式
+            self.provider = "minimax"
+            self.base_url = base_url or os.environ.get("MINIMAX_BASE_URL", "https://api.minimax.io/anthropic/v1")
         else:
             # 默认使用 MiniMax
             self.provider = "minimax"

@@ -12,16 +12,20 @@ from app.models.db_trade import Trade
 from app.models.db_holding import Holding
 from app.models.db_market_status import MarketStatus
 from app.models.db_chat import ChatRoom, ChatRoomMember, ChatMessage
+from app.models.db_memory import Memory, MemorySummary, MemoryIndex
 
 __all__ = [
-    "Base", 
-    "Agent", 
-    "Stock", 
-    "Order", 
-    "Trade", 
+    "Base",
+    "Agent",
+    "Stock",
+    "Order",
+    "Trade",
     "Holding",
     "MarketStatus",
     "ChatRoom",
-    "ChatRoomMember", 
-    "ChatMessage"
+    "ChatRoomMember",
+    "ChatMessage",
+    "Memory",
+    "MemorySummary",
+    "MemoryIndex"
 ]
